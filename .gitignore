@@ -1,0 +1,6 @@
+# results/ tracked for published jsonl summaries
+results/*.log
+results/*/
+
+__pycache__/
+*.pyc
