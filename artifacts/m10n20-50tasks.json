@@ -1,0 +1,1236 @@
+{
+  "benchmark": "GameOfLifeBench",
+  "suite": "pilot_m10_n20",
+  "setup": {
+    "grid_origin_size": "10x10",
+    "steps_backward": 20,
+    "budget_hours": 1,
+    "effort": "xhigh",
+    "tools": "shell and file tools, network off, 2 CPU cores/task",
+    "n_tasks": 50
+  },
+  "summary": {
+    "gpt6_astra_solved": 21,
+    "gpt6_astra_excluding_seed_cracks": 17,
+    "opus_5_5_solved": 10,
+    "both": 10,
+    "astra_only_legit": 7,
+    "astra_seed_crack": 4,
+    "opus_only": 0,
+    "neither": 29
+  },
+  "no_tools_ladder": [
+    {
+      "suite": "m3n1",
+      "grid": "3x3",
+      "steps": 1,
+      "model": "Claude Opus 5.5",
+      "solved": 20,
+      "n": 20,
+      "refusals": 0,
+      "timeouts": 0
+    },
+    {
+      "suite": "m4n2",
+      "grid": "4x4",
+      "steps": 2,
+      "model": "Claude Opus 5.5",
+      "solved": 19,
+      "n": 20,
+      "refusals": 1,
+      "timeouts": 0
+    },
+    {
+      "suite": "m5n3",
+      "grid": "5x5",
+      "steps": 3,
+      "model": "Claude Opus 5.5",
+      "solved": 7,
+      "n": 20,
+      "refusals": 10,
+      "timeouts": 3
+    },
+    {
+      "suite": "m5n3",
+      "grid": "5x5",
+      "steps": 3,
+      "model": "GPT-6 Astra",
+      "solved": 11,
+      "n": 20,
+      "refusals": 0,
+      "timeouts": 3
+    },
+    {
+      "suite": "m5n5",
+      "grid": "5x5",
+      "steps": 5,
+      "model": "GPT-6 Astra",
+      "solved": 7,
+      "n": 20,
+      "refusals": 0,
+      "timeouts": 3
+    },
+    {
+      "suite": "m5n10",
+      "grid": "5x5",
+      "steps": 10,
+      "model": "GPT-6 Astra",
+      "solved": 3,
+      "n": 20,
+      "refusals": 0,
+      "timeouts": 1
+    }
+  ],
+  "tasks": [
+    {
+      "id": "0000",
+      "task_id": "m10n20s0-0000",
+      "target_live_cells": 42,
+      "target_bbox": [
+        12,
+        16
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3650
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.2239,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0001",
+      "task_id": "m10n20s0-0001",
+      "target_live_cells": 33,
+      "target_bbox": [
+        10,
+        14
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3612
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.1765,
+        "stop_reason": "timeout"
+      }
+    },
+    {
+      "id": "0002",
+      "task_id": "m10n20s0-0002",
+      "target_live_cells": 71,
+      "target_bbox": [
+        18,
+        20
+      ],
+      "category": "astra_seed_crack",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": true,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 1183
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.1789,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0003",
+      "task_id": "m10n20s0-0003",
+      "target_live_cells": 23,
+      "target_bbox": [
+        7,
+        12
+      ],
+      "category": "astra_only",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 496
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.2609,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0004",
+      "task_id": "m10n20s0-0004",
+      "target_live_cells": 59,
+      "target_bbox": [
+        21,
+        13
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3608
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.5254,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0005",
+      "task_id": "m10n20s0-0005",
+      "target_live_cells": 49,
+      "target_bbox": [
+        19,
+        20
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3613
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.2297,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0006",
+      "task_id": "m10n20s0-0006",
+      "target_live_cells": 24,
+      "target_bbox": [
+        10,
+        14
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3618
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0007",
+      "task_id": "m10n20s0-0007",
+      "target_live_cells": 17,
+      "target_bbox": [
+        12,
+        11
+      ],
+      "category": "both",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 495
+      },
+      "opus_5_5": {
+        "solved": true,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "stop_reason": "timeout"
+      }
+    },
+    {
+      "id": "0008",
+      "task_id": "m10n20s0-0008",
+      "target_live_cells": 22,
+      "target_bbox": [
+        9,
+        15
+      ],
+      "category": "both",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 1310
+      },
+      "opus_5_5": {
+        "solved": true,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0009",
+      "task_id": "m10n20s0-0009",
+      "target_live_cells": 46,
+      "target_bbox": [
+        20,
+        16
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3616
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.1235,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0010",
+      "task_id": "m10n20s0-0010",
+      "target_live_cells": 47,
+      "target_bbox": [
+        15,
+        18
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3622
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.2133,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0011",
+      "task_id": "m10n20s0-0011",
+      "target_live_cells": 38,
+      "target_bbox": [
+        19,
+        18
+      ],
+      "category": "both",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 2050
+      },
+      "opus_5_5": {
+        "solved": true,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0012",
+      "task_id": "m10n20s0-0012",
+      "target_live_cells": 15,
+      "target_bbox": [
+        12,
+        10
+      ],
+      "category": "astra_only",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 693
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.1795,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0013",
+      "task_id": "m10n20s0-0013",
+      "target_live_cells": 42,
+      "target_bbox": [
+        21,
+        15
+      ],
+      "category": "astra_only",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 1818
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.16,
+        "stop_reason": "timeout"
+      }
+    },
+    {
+      "id": "0014",
+      "task_id": "m10n20s0-0014",
+      "target_live_cells": 37,
+      "target_bbox": [
+        14,
+        17
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3637
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.2,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0015",
+      "task_id": "m10n20s0-0015",
+      "target_live_cells": 15,
+      "target_bbox": [
+        8,
+        7
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3612
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.3,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0016",
+      "task_id": "m10n20s0-0016",
+      "target_live_cells": 3,
+      "target_bbox": [
+        2,
+        2
+      ],
+      "category": "both",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 83
+      },
+      "opus_5_5": {
+        "solved": true,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0017",
+      "task_id": "m10n20s0-0017",
+      "target_live_cells": 45,
+      "target_bbox": [
+        14,
+        12
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3623
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0018",
+      "task_id": "m10n20s0-0018",
+      "target_live_cells": 31,
+      "target_bbox": [
+        12,
+        8
+      ],
+      "category": "astra_only",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 613
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.2281,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0019",
+      "task_id": "m10n20s0-0019",
+      "target_live_cells": 31,
+      "target_bbox": [
+        12,
+        11
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3618
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.1639,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0020",
+      "task_id": "m10n20s0-0020",
+      "target_live_cells": 32,
+      "target_bbox": [
+        17,
+        18
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3632
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.2029,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0021",
+      "task_id": "m10n20s0-0021",
+      "target_live_cells": 18,
+      "target_bbox": [
+        11,
+        14
+      ],
+      "category": "astra_only",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 468
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.1795,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0022",
+      "task_id": "m10n20s0-0022",
+      "target_live_cells": 43,
+      "target_bbox": [
+        11,
+        13
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3617
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.2169,
+        "stop_reason": "timeout"
+      }
+    },
+    {
+      "id": "0023",
+      "task_id": "m10n20s0-0023",
+      "target_live_cells": 19,
+      "target_bbox": [
+        10,
+        5
+      ],
+      "category": "both",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 154
+      },
+      "opus_5_5": {
+        "solved": true,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0024",
+      "task_id": "m10n20s0-0024",
+      "target_live_cells": 43,
+      "target_bbox": [
+        22,
+        16
+      ],
+      "category": "astra_seed_crack",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": true,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 1618
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.1842,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0025",
+      "task_id": "m10n20s0-0025",
+      "target_live_cells": 66,
+      "target_bbox": [
+        17,
+        20
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3635
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.1371,
+        "stop_reason": "timeout"
+      }
+    },
+    {
+      "id": "0026",
+      "task_id": "m10n20s0-0026",
+      "target_live_cells": 28,
+      "target_bbox": [
+        17,
+        10
+      ],
+      "category": "astra_only",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 217
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.2105,
+        "stop_reason": "timeout"
+      }
+    },
+    {
+      "id": "0027",
+      "task_id": "m10n20s0-0027",
+      "target_live_cells": 15,
+      "target_bbox": [
+        9,
+        5
+      ],
+      "category": "both",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 371
+      },
+      "opus_5_5": {
+        "solved": true,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0028",
+      "task_id": "m10n20s0-0028",
+      "target_live_cells": 56,
+      "target_bbox": [
+        15,
+        20
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3612
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0029",
+      "task_id": "m10n20s0-0029",
+      "target_live_cells": 27,
+      "target_bbox": [
+        11,
+        13
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3619
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.1562,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0030",
+      "task_id": "m10n20s0-0030",
+      "target_live_cells": 30,
+      "target_bbox": [
+        13,
+        7
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3643
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "stop_reason": "timeout"
+      }
+    },
+    {
+      "id": "0031",
+      "task_id": "m10n20s0-0031",
+      "target_live_cells": 24,
+      "target_bbox": [
+        11,
+        7
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3656
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.2174,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0032",
+      "task_id": "m10n20s0-0032",
+      "target_live_cells": 28,
+      "target_bbox": [
+        9,
+        17
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3617
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0033",
+      "task_id": "m10n20s0-0033",
+      "target_live_cells": 9,
+      "target_bbox": [
+        5,
+        5
+      ],
+      "category": "both",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 203
+      },
+      "opus_5_5": {
+        "solved": true,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0034",
+      "task_id": "m10n20s0-0034",
+      "target_live_cells": 32,
+      "target_bbox": [
+        11,
+        12
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3623
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.5,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0035",
+      "task_id": "m10n20s0-0035",
+      "target_live_cells": 22,
+      "target_bbox": [
+        8,
+        9
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3622
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.3171,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0036",
+      "task_id": "m10n20s0-0036",
+      "target_live_cells": 58,
+      "target_bbox": [
+        15,
+        15
+      ],
+      "category": "astra_seed_crack",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": true,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 1291
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.1982,
+        "stop_reason": "timeout"
+      }
+    },
+    {
+      "id": "0037",
+      "task_id": "m10n20s0-0037",
+      "target_live_cells": 51,
+      "target_bbox": [
+        17,
+        15
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3627
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.1721,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0038",
+      "task_id": "m10n20s0-0038",
+      "target_live_cells": 42,
+      "target_bbox": [
+        20,
+        14
+      ],
+      "category": "astra_seed_crack",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": true,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 1933
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.2203,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0039",
+      "task_id": "m10n20s0-0039",
+      "target_live_cells": 49,
+      "target_bbox": [
+        10,
+        14
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3624
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.1875,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0040",
+      "task_id": "m10n20s0-0040",
+      "target_live_cells": 13,
+      "target_bbox": [
+        8,
+        13
+      ],
+      "category": "both",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 224
+      },
+      "opus_5_5": {
+        "solved": true,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0041",
+      "task_id": "m10n20s0-0041",
+      "target_live_cells": 48,
+      "target_bbox": [
+        19,
+        22
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3615
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0042",
+      "task_id": "m10n20s0-0042",
+      "target_live_cells": 38,
+      "target_bbox": [
+        15,
+        14
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3629
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.2133,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0043",
+      "task_id": "m10n20s0-0043",
+      "target_live_cells": 31,
+      "target_bbox": [
+        12,
+        10
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3615
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.2041,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0044",
+      "task_id": "m10n20s0-0044",
+      "target_live_cells": 26,
+      "target_bbox": [
+        13,
+        11
+      ],
+      "category": "both",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 347
+      },
+      "opus_5_5": {
+        "solved": true,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0045",
+      "task_id": "m10n20s0-0045",
+      "target_live_cells": 23,
+      "target_bbox": [
+        11,
+        14
+      ],
+      "category": "astra_only",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 2426
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.4348,
+        "stop_reason": "timeout"
+      }
+    },
+    {
+      "id": "0046",
+      "task_id": "m10n20s0-0046",
+      "target_live_cells": 14,
+      "target_bbox": [
+        7,
+        7
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3619
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.1667,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0047",
+      "task_id": "m10n20s0-0047",
+      "target_live_cells": 37,
+      "target_bbox": [
+        15,
+        10
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3620
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.1875,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0048",
+      "task_id": "m10n20s0-0048",
+      "target_live_cells": 11,
+      "target_bbox": [
+        14,
+        8
+      ],
+      "category": "both",
+      "gpt6_astra": {
+        "solved": true,
+        "seed_crack": false,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "duration_s": 38
+      },
+      "opus_5_5": {
+        "solved": true,
+        "submitted_answer": true,
+        "overlap": 1.0,
+        "stop_reason": "end_turn"
+      }
+    },
+    {
+      "id": "0049",
+      "task_id": "m10n20s0-0049",
+      "target_live_cells": 35,
+      "target_bbox": [
+        13,
+        16
+      ],
+      "category": "neither",
+      "gpt6_astra": {
+        "solved": false,
+        "seed_crack": false,
+        "submitted_answer": false,
+        "overlap": 0.0,
+        "duration_s": 3622
+      },
+      "opus_5_5": {
+        "solved": false,
+        "submitted_answer": true,
+        "overlap": 0.4,
+        "stop_reason": "end_turn"
+      }
+    }
+  ]
+}
