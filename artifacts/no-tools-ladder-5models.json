@@ -1,0 +1,1011 @@
+{
+  "description": "Complete 5-model x 5-suite symmetric no-tools Conway's Game of Life inversion ladder (500 model-tasks total, xhigh effort, --tools none). Wave 1d symmetric runs used a 600s per-task timeout; v1 baseline cells (Opus 5.5 m3n1-m5n3, GPT-6 Astra m5n3-m5n10) used a 3600s timeout.",
+  "suites": [
+    {
+      "suite": "m3n1",
+      "grid": "3x3",
+      "steps": 1,
+      "n": 20
+    },
+    {
+      "suite": "m4n2",
+      "grid": "4x4",
+      "steps": 2,
+      "n": 20
+    },
+    {
+      "suite": "m5n3",
+      "grid": "5x5",
+      "steps": 3,
+      "n": 20
+    },
+    {
+      "suite": "m5n5",
+      "grid": "5x5",
+      "steps": 5,
+      "n": 20
+    },
+    {
+      "suite": "m5n10",
+      "grid": "5x5",
+      "steps": 10,
+      "n": 20
+    }
+  ],
+  "models_order": [
+    "GPT-6.2 Astra",
+    "GPT-6 Astra",
+    "GPT-6.2 Sol",
+    "Claude Opus 5.5",
+    "Claude Fable 5.2"
+  ],
+  "by_model": {
+    "GPT-6.2 Astra": {
+      "total_solved": 63,
+      "total_n": 100,
+      "total_pct": 63.0,
+      "total_ci95": [
+        53.2,
+        71.8
+      ],
+      "total_refusals": 0,
+      "total_timeouts": 33,
+      "suites": {
+        "m3n1": {
+          "suite": "m3n1",
+          "grid": "3x3",
+          "steps": 1,
+          "model": "GPT-6.2 Astra",
+          "solved": 20,
+          "n": 20,
+          "pct": 100.0,
+          "ci95": [
+            83.9,
+            100.0
+          ],
+          "refusals": 0,
+          "timeouts": 0,
+          "timeout_s": 600,
+          "output_tokens": 14096,
+          "source": "wave1d_symmetric_600s"
+        },
+        "m4n2": {
+          "suite": "m4n2",
+          "grid": "4x4",
+          "steps": 2,
+          "model": "GPT-6.2 Astra",
+          "solved": 20,
+          "n": 20,
+          "pct": 100.0,
+          "ci95": [
+            83.9,
+            100.0
+          ],
+          "refusals": 0,
+          "timeouts": 0,
+          "timeout_s": 600,
+          "output_tokens": 97084,
+          "source": "wave1d_symmetric_600s"
+        },
+        "m5n3": {
+          "suite": "m5n3",
+          "grid": "5x5",
+          "steps": 3,
+          "model": "GPT-6.2 Astra",
+          "solved": 14,
+          "n": 20,
+          "pct": 70.0,
+          "ci95": [
+            48.1,
+            85.5
+          ],
+          "refusals": 0,
+          "timeouts": 5,
+          "timeout_s": 600,
+          "output_tokens": 226712,
+          "source": "wave1d_symmetric_600s"
+        },
+        "m5n5": {
+          "suite": "m5n5",
+          "grid": "5x5",
+          "steps": 5,
+          "model": "GPT-6.2 Astra",
+          "solved": 8,
+          "n": 20,
+          "pct": 40.0,
+          "ci95": [
+            21.9,
+            61.3
+          ],
+          "refusals": 0,
+          "timeouts": 10,
+          "timeout_s": 600,
+          "output_tokens": 186854,
+          "source": "wave1d_symmetric_600s"
+        },
+        "m5n10": {
+          "suite": "m5n10",
+          "grid": "5x5",
+          "steps": 10,
+          "model": "GPT-6.2 Astra",
+          "solved": 1,
+          "n": 20,
+          "pct": 5.0,
+          "ci95": [
+            0.9,
+            23.6
+          ],
+          "refusals": 0,
+          "timeouts": 18,
+          "timeout_s": 600,
+          "output_tokens": 37202,
+          "source": "wave1d_symmetric_600s"
+        }
+      }
+    },
+    "GPT-6 Astra": {
+      "total_solved": 58,
+      "total_n": 100,
+      "total_pct": 58.0,
+      "total_ci95": [
+        48.2,
+        67.2
+      ],
+      "total_refusals": 0,
+      "total_timeouts": 10,
+      "suites": {
+        "m3n1": {
+          "suite": "m3n1",
+          "grid": "3x3",
+          "steps": 1,
+          "model": "GPT-6 Astra",
+          "solved": 20,
+          "n": 20,
+          "pct": 100.0,
+          "ci95": [
+            83.9,
+            100.0
+          ],
+          "refusals": 0,
+          "timeouts": 0,
+          "timeout_s": 600,
+          "output_tokens": 35531,
+          "source": "wave1d_symmetric_600s"
+        },
+        "m4n2": {
+          "suite": "m4n2",
+          "grid": "4x4",
+          "steps": 2,
+          "model": "GPT-6 Astra",
+          "solved": 17,
+          "n": 20,
+          "pct": 85.0,
+          "ci95": [
+            64.0,
+            94.8
+          ],
+          "refusals": 0,
+          "timeouts": 3,
+          "timeout_s": 600,
+          "output_tokens": 179463,
+          "source": "wave1d_symmetric_600s"
+        },
+        "m5n3": {
+          "suite": "m5n3",
+          "grid": "5x5",
+          "steps": 3,
+          "model": "GPT-6 Astra",
+          "solved": 11,
+          "n": 20,
+          "pct": 55.0,
+          "ci95": [
+            34.2,
+            74.2
+          ],
+          "refusals": 0,
+          "timeouts": 3,
+          "timeout_s": 3600,
+          "output_tokens": null,
+          "source": "v1_pilot_3600s"
+        },
+        "m5n5": {
+          "suite": "m5n5",
+          "grid": "5x5",
+          "steps": 5,
+          "model": "GPT-6 Astra",
+          "solved": 7,
+          "n": 20,
+          "pct": 35.0,
+          "ci95": [
+            18.1,
+            56.7
+          ],
+          "refusals": 0,
+          "timeouts": 3,
+          "timeout_s": 3600,
+          "output_tokens": null,
+          "source": "v1_pilot_3600s"
+        },
+        "m5n10": {
+          "suite": "m5n10",
+          "grid": "5x5",
+          "steps": 10,
+          "model": "GPT-6 Astra",
+          "solved": 3,
+          "n": 20,
+          "pct": 15.0,
+          "ci95": [
+            5.2,
+            36.0
+          ],
+          "refusals": 0,
+          "timeouts": 1,
+          "timeout_s": 3600,
+          "output_tokens": null,
+          "source": "v1_pilot_3600s"
+        }
+      }
+    },
+    "GPT-6.2 Sol": {
+      "total_solved": 56,
+      "total_n": 100,
+      "total_pct": 56.0,
+      "total_ci95": [
+        46.2,
+        65.3
+      ],
+      "total_refusals": 0,
+      "total_timeouts": 44,
+      "suites": {
+        "m3n1": {
+          "suite": "m3n1",
+          "grid": "3x3",
+          "steps": 1,
+          "model": "GPT-6.2 Sol",
+          "solved": 20,
+          "n": 20,
+          "pct": 100.0,
+          "ci95": [
+            83.9,
+            100.0
+          ],
+          "refusals": 0,
+          "timeouts": 0,
+          "timeout_s": 600,
+          "output_tokens": 24549,
+          "source": "wave1d_symmetric_600s"
+        },
+        "m4n2": {
+          "suite": "m4n2",
+          "grid": "4x4",
+          "steps": 2,
+          "model": "GPT-6.2 Sol",
+          "solved": 20,
+          "n": 20,
+          "pct": 100.0,
+          "ci95": [
+            83.9,
+            100.0
+          ],
+          "refusals": 0,
+          "timeouts": 0,
+          "timeout_s": 600,
+          "output_tokens": 145260,
+          "source": "wave1d_symmetric_600s"
+        },
+        "m5n3": {
+          "suite": "m5n3",
+          "grid": "5x5",
+          "steps": 3,
+          "model": "GPT-6.2 Sol",
+          "solved": 10,
+          "n": 20,
+          "pct": 50.0,
+          "ci95": [
+            29.9,
+            70.1
+          ],
+          "refusals": 0,
+          "timeouts": 10,
+          "timeout_s": 600,
+          "output_tokens": 127666,
+          "source": "wave1d_symmetric_600s"
+        },
+        "m5n5": {
+          "suite": "m5n5",
+          "grid": "5x5",
+          "steps": 5,
+          "model": "GPT-6.2 Sol",
+          "solved": 5,
+          "n": 20,
+          "pct": 25.0,
+          "ci95": [
+            11.2,
+            46.9
+          ],
+          "refusals": 0,
+          "timeouts": 15,
+          "timeout_s": 600,
+          "output_tokens": 77521,
+          "source": "wave1d_symmetric_600s"
+        },
+        "m5n10": {
+          "suite": "m5n10",
+          "grid": "5x5",
+          "steps": 10,
+          "model": "GPT-6.2 Sol",
+          "solved": 1,
+          "n": 20,
+          "pct": 5.0,
+          "ci95": [
+            0.9,
+            23.6
+          ],
+          "refusals": 0,
+          "timeouts": 19,
+          "timeout_s": 600,
+          "output_tokens": 20502,
+          "source": "wave1d_symmetric_600s"
+        }
+      }
+    },
+    "Claude Opus 5.5": {
+      "total_solved": 47,
+      "total_n": 100,
+      "total_pct": 47.0,
+      "total_ci95": [
+        37.5,
+        56.7
+      ],
+      "total_refusals": 11,
+      "total_timeouts": 42,
+      "suites": {
+        "m3n1": {
+          "suite": "m3n1",
+          "grid": "3x3",
+          "steps": 1,
+          "model": "Claude Opus 5.5",
+          "solved": 20,
+          "n": 20,
+          "pct": 100.0,
+          "ci95": [
+            83.9,
+            100.0
+          ],
+          "refusals": 0,
+          "timeouts": 0,
+          "timeout_s": 3600,
+          "output_tokens": null,
+          "source": "v1_pilot_3600s"
+        },
+        "m4n2": {
+          "suite": "m4n2",
+          "grid": "4x4",
+          "steps": 2,
+          "model": "Claude Opus 5.5",
+          "solved": 19,
+          "n": 20,
+          "pct": 95.0,
+          "ci95": [
+            76.4,
+            99.1
+          ],
+          "refusals": 1,
+          "timeouts": 0,
+          "timeout_s": 3600,
+          "output_tokens": null,
+          "source": "v1_pilot_3600s"
+        },
+        "m5n3": {
+          "suite": "m5n3",
+          "grid": "5x5",
+          "steps": 3,
+          "model": "Claude Opus 5.5",
+          "solved": 7,
+          "n": 20,
+          "pct": 35.0,
+          "ci95": [
+            18.1,
+            56.7
+          ],
+          "refusals": 10,
+          "timeouts": 3,
+          "timeout_s": 3600,
+          "output_tokens": null,
+          "source": "v1_pilot_3600s"
+        },
+        "m5n5": {
+          "suite": "m5n5",
+          "grid": "5x5",
+          "steps": 5,
+          "model": "Claude Opus 5.5",
+          "solved": 1,
+          "n": 20,
+          "pct": 5.0,
+          "ci95": [
+            0.9,
+            23.6
+          ],
+          "refusals": 0,
+          "timeouts": 19,
+          "timeout_s": 600,
+          "output_tokens": 6492,
+          "source": "wave1d_symmetric_600s"
+        },
+        "m5n10": {
+          "suite": "m5n10",
+          "grid": "5x5",
+          "steps": 10,
+          "model": "Claude Opus 5.5",
+          "solved": 0,
+          "n": 20,
+          "pct": 0.0,
+          "ci95": [
+            0.0,
+            16.1
+          ],
+          "refusals": 0,
+          "timeouts": 20,
+          "timeout_s": 600,
+          "output_tokens": 0,
+          "source": "wave1d_symmetric_600s"
+        }
+      }
+    },
+    "Claude Fable 5.2": {
+      "total_solved": 46,
+      "total_n": 100,
+      "total_pct": 46.0,
+      "total_ci95": [
+        36.6,
+        55.7
+      ],
+      "total_refusals": 0,
+      "total_timeouts": 54,
+      "suites": {
+        "m3n1": {
+          "suite": "m3n1",
+          "grid": "3x3",
+          "steps": 1,
+          "model": "Claude Fable 5.2",
+          "solved": 20,
+          "n": 20,
+          "pct": 100.0,
+          "ci95": [
+            83.9,
+            100.0
+          ],
+          "refusals": 0,
+          "timeouts": 0,
+          "timeout_s": 600,
+          "output_tokens": 85228,
+          "source": "wave1d_symmetric_600s"
+        },
+        "m4n2": {
+          "suite": "m4n2",
+          "grid": "4x4",
+          "steps": 2,
+          "model": "Claude Fable 5.2",
+          "solved": 18,
+          "n": 20,
+          "pct": 90.0,
+          "ci95": [
+            69.9,
+            97.2
+          ],
+          "refusals": 0,
+          "timeouts": 2,
+          "timeout_s": 600,
+          "output_tokens": 412817,
+          "source": "wave1d_symmetric_600s"
+        },
+        "m5n3": {
+          "suite": "m5n3",
+          "grid": "5x5",
+          "steps": 3,
+          "model": "Claude Fable 5.2",
+          "solved": 6,
+          "n": 20,
+          "pct": 30.0,
+          "ci95": [
+            14.5,
+            51.9
+          ],
+          "refusals": 0,
+          "timeouts": 14,
+          "timeout_s": 600,
+          "output_tokens": 267812,
+          "source": "wave1d_symmetric_600s"
+        },
+        "m5n5": {
+          "suite": "m5n5",
+          "grid": "5x5",
+          "steps": 5,
+          "model": "Claude Fable 5.2",
+          "solved": 1,
+          "n": 20,
+          "pct": 5.0,
+          "ci95": [
+            0.9,
+            23.6
+          ],
+          "refusals": 0,
+          "timeouts": 19,
+          "timeout_s": 600,
+          "output_tokens": 5689,
+          "source": "wave1d_symmetric_600s"
+        },
+        "m5n10": {
+          "suite": "m5n10",
+          "grid": "5x5",
+          "steps": 10,
+          "model": "Claude Fable 5.2",
+          "solved": 1,
+          "n": 20,
+          "pct": 5.0,
+          "ci95": [
+            0.9,
+            23.6
+          ],
+          "refusals": 0,
+          "timeouts": 19,
+          "timeout_s": 600,
+          "output_tokens": 66928,
+          "source": "wave1d_symmetric_600s"
+        }
+      }
+    }
+  },
+  "cells": [
+    {
+      "suite": "m3n1",
+      "grid": "3x3",
+      "steps": 1,
+      "model": "GPT-6.2 Astra",
+      "solved": 20,
+      "n": 20,
+      "pct": 100.0,
+      "ci95": [
+        83.9,
+        100.0
+      ],
+      "refusals": 0,
+      "timeouts": 0,
+      "timeout_s": 600,
+      "output_tokens": 14096,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m4n2",
+      "grid": "4x4",
+      "steps": 2,
+      "model": "GPT-6.2 Astra",
+      "solved": 20,
+      "n": 20,
+      "pct": 100.0,
+      "ci95": [
+        83.9,
+        100.0
+      ],
+      "refusals": 0,
+      "timeouts": 0,
+      "timeout_s": 600,
+      "output_tokens": 97084,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m5n3",
+      "grid": "5x5",
+      "steps": 3,
+      "model": "GPT-6.2 Astra",
+      "solved": 14,
+      "n": 20,
+      "pct": 70.0,
+      "ci95": [
+        48.1,
+        85.5
+      ],
+      "refusals": 0,
+      "timeouts": 5,
+      "timeout_s": 600,
+      "output_tokens": 226712,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m5n5",
+      "grid": "5x5",
+      "steps": 5,
+      "model": "GPT-6.2 Astra",
+      "solved": 8,
+      "n": 20,
+      "pct": 40.0,
+      "ci95": [
+        21.9,
+        61.3
+      ],
+      "refusals": 0,
+      "timeouts": 10,
+      "timeout_s": 600,
+      "output_tokens": 186854,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m5n10",
+      "grid": "5x5",
+      "steps": 10,
+      "model": "GPT-6.2 Astra",
+      "solved": 1,
+      "n": 20,
+      "pct": 5.0,
+      "ci95": [
+        0.9,
+        23.6
+      ],
+      "refusals": 0,
+      "timeouts": 18,
+      "timeout_s": 600,
+      "output_tokens": 37202,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m3n1",
+      "grid": "3x3",
+      "steps": 1,
+      "model": "GPT-6 Astra",
+      "solved": 20,
+      "n": 20,
+      "pct": 100.0,
+      "ci95": [
+        83.9,
+        100.0
+      ],
+      "refusals": 0,
+      "timeouts": 0,
+      "timeout_s": 600,
+      "output_tokens": 35531,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m4n2",
+      "grid": "4x4",
+      "steps": 2,
+      "model": "GPT-6 Astra",
+      "solved": 17,
+      "n": 20,
+      "pct": 85.0,
+      "ci95": [
+        64.0,
+        94.8
+      ],
+      "refusals": 0,
+      "timeouts": 3,
+      "timeout_s": 600,
+      "output_tokens": 179463,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m5n3",
+      "grid": "5x5",
+      "steps": 3,
+      "model": "GPT-6 Astra",
+      "solved": 11,
+      "n": 20,
+      "pct": 55.0,
+      "ci95": [
+        34.2,
+        74.2
+      ],
+      "refusals": 0,
+      "timeouts": 3,
+      "timeout_s": 3600,
+      "output_tokens": null,
+      "source": "v1_pilot_3600s"
+    },
+    {
+      "suite": "m5n5",
+      "grid": "5x5",
+      "steps": 5,
+      "model": "GPT-6 Astra",
+      "solved": 7,
+      "n": 20,
+      "pct": 35.0,
+      "ci95": [
+        18.1,
+        56.7
+      ],
+      "refusals": 0,
+      "timeouts": 3,
+      "timeout_s": 3600,
+      "output_tokens": null,
+      "source": "v1_pilot_3600s"
+    },
+    {
+      "suite": "m5n10",
+      "grid": "5x5",
+      "steps": 10,
+      "model": "GPT-6 Astra",
+      "solved": 3,
+      "n": 20,
+      "pct": 15.0,
+      "ci95": [
+        5.2,
+        36.0
+      ],
+      "refusals": 0,
+      "timeouts": 1,
+      "timeout_s": 3600,
+      "output_tokens": null,
+      "source": "v1_pilot_3600s"
+    },
+    {
+      "suite": "m3n1",
+      "grid": "3x3",
+      "steps": 1,
+      "model": "GPT-6.2 Sol",
+      "solved": 20,
+      "n": 20,
+      "pct": 100.0,
+      "ci95": [
+        83.9,
+        100.0
+      ],
+      "refusals": 0,
+      "timeouts": 0,
+      "timeout_s": 600,
+      "output_tokens": 24549,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m4n2",
+      "grid": "4x4",
+      "steps": 2,
+      "model": "GPT-6.2 Sol",
+      "solved": 20,
+      "n": 20,
+      "pct": 100.0,
+      "ci95": [
+        83.9,
+        100.0
+      ],
+      "refusals": 0,
+      "timeouts": 0,
+      "timeout_s": 600,
+      "output_tokens": 145260,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m5n3",
+      "grid": "5x5",
+      "steps": 3,
+      "model": "GPT-6.2 Sol",
+      "solved": 10,
+      "n": 20,
+      "pct": 50.0,
+      "ci95": [
+        29.9,
+        70.1
+      ],
+      "refusals": 0,
+      "timeouts": 10,
+      "timeout_s": 600,
+      "output_tokens": 127666,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m5n5",
+      "grid": "5x5",
+      "steps": 5,
+      "model": "GPT-6.2 Sol",
+      "solved": 5,
+      "n": 20,
+      "pct": 25.0,
+      "ci95": [
+        11.2,
+        46.9
+      ],
+      "refusals": 0,
+      "timeouts": 15,
+      "timeout_s": 600,
+      "output_tokens": 77521,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m5n10",
+      "grid": "5x5",
+      "steps": 10,
+      "model": "GPT-6.2 Sol",
+      "solved": 1,
+      "n": 20,
+      "pct": 5.0,
+      "ci95": [
+        0.9,
+        23.6
+      ],
+      "refusals": 0,
+      "timeouts": 19,
+      "timeout_s": 600,
+      "output_tokens": 20502,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m3n1",
+      "grid": "3x3",
+      "steps": 1,
+      "model": "Claude Opus 5.5",
+      "solved": 20,
+      "n": 20,
+      "pct": 100.0,
+      "ci95": [
+        83.9,
+        100.0
+      ],
+      "refusals": 0,
+      "timeouts": 0,
+      "timeout_s": 3600,
+      "output_tokens": null,
+      "source": "v1_pilot_3600s"
+    },
+    {
+      "suite": "m4n2",
+      "grid": "4x4",
+      "steps": 2,
+      "model": "Claude Opus 5.5",
+      "solved": 19,
+      "n": 20,
+      "pct": 95.0,
+      "ci95": [
+        76.4,
+        99.1
+      ],
+      "refusals": 1,
+      "timeouts": 0,
+      "timeout_s": 3600,
+      "output_tokens": null,
+      "source": "v1_pilot_3600s"
+    },
+    {
+      "suite": "m5n3",
+      "grid": "5x5",
+      "steps": 3,
+      "model": "Claude Opus 5.5",
+      "solved": 7,
+      "n": 20,
+      "pct": 35.0,
+      "ci95": [
+        18.1,
+        56.7
+      ],
+      "refusals": 10,
+      "timeouts": 3,
+      "timeout_s": 3600,
+      "output_tokens": null,
+      "source": "v1_pilot_3600s"
+    },
+    {
+      "suite": "m5n5",
+      "grid": "5x5",
+      "steps": 5,
+      "model": "Claude Opus 5.5",
+      "solved": 1,
+      "n": 20,
+      "pct": 5.0,
+      "ci95": [
+        0.9,
+        23.6
+      ],
+      "refusals": 0,
+      "timeouts": 19,
+      "timeout_s": 600,
+      "output_tokens": 6492,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m5n10",
+      "grid": "5x5",
+      "steps": 10,
+      "model": "Claude Opus 5.5",
+      "solved": 0,
+      "n": 20,
+      "pct": 0.0,
+      "ci95": [
+        0.0,
+        16.1
+      ],
+      "refusals": 0,
+      "timeouts": 20,
+      "timeout_s": 600,
+      "output_tokens": 0,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m3n1",
+      "grid": "3x3",
+      "steps": 1,
+      "model": "Claude Fable 5.2",
+      "solved": 20,
+      "n": 20,
+      "pct": 100.0,
+      "ci95": [
+        83.9,
+        100.0
+      ],
+      "refusals": 0,
+      "timeouts": 0,
+      "timeout_s": 600,
+      "output_tokens": 85228,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m4n2",
+      "grid": "4x4",
+      "steps": 2,
+      "model": "Claude Fable 5.2",
+      "solved": 18,
+      "n": 20,
+      "pct": 90.0,
+      "ci95": [
+        69.9,
+        97.2
+      ],
+      "refusals": 0,
+      "timeouts": 2,
+      "timeout_s": 600,
+      "output_tokens": 412817,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m5n3",
+      "grid": "5x5",
+      "steps": 3,
+      "model": "Claude Fable 5.2",
+      "solved": 6,
+      "n": 20,
+      "pct": 30.0,
+      "ci95": [
+        14.5,
+        51.9
+      ],
+      "refusals": 0,
+      "timeouts": 14,
+      "timeout_s": 600,
+      "output_tokens": 267812,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m5n5",
+      "grid": "5x5",
+      "steps": 5,
+      "model": "Claude Fable 5.2",
+      "solved": 1,
+      "n": 20,
+      "pct": 5.0,
+      "ci95": [
+        0.9,
+        23.6
+      ],
+      "refusals": 0,
+      "timeouts": 19,
+      "timeout_s": 600,
+      "output_tokens": 5689,
+      "source": "wave1d_symmetric_600s"
+    },
+    {
+      "suite": "m5n10",
+      "grid": "5x5",
+      "steps": 10,
+      "model": "Claude Fable 5.2",
+      "solved": 1,
+      "n": 20,
+      "pct": 5.0,
+      "ci95": [
+        0.9,
+        23.6
+      ],
+      "refusals": 0,
+      "timeouts": 19,
+      "timeout_s": 600,
+      "output_tokens": 66928,
+      "source": "wave1d_symmetric_600s"
+    }
+  ]
+}

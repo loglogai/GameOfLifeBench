@@ -20,10 +20,10 @@ subreaper, task suites, and published results from the 50-task coding-agent run 
 Both models ran with shell and file tools enabled, no network access, and 2 CPU cores per task on `10×10` seeds evolved
 20 steps forward (targets range from 3 to 71 live cells).
 
-| Model | Harness | Solved | Excl. seed cracks | Partition | Miss behavior |
+| Model | Harness | Solved (Wilson 95% CI) | Excl. seed cracks (95% CI) | Partition | Miss behavior |
 |---|---|---:|---:|---|---|
-| GPT-6 Astra | `codex exec` | 21/50 (42%) | 17/50 (34%) | 10 shared, 7 Astra-only, 4 seed cracks | 0/29 unverified (ran full hour) |
-| Claude Opus 5.5 | `claude -p` | 10/50 (20%) | 10/50 (20%) | 10 shared, 0 Opus-only | 34/40 partial grids handed in early |
+| GPT-6 Astra | `codex exec` | 21/50 (42.0%, 29.4–55.8%) | 17/50 (34.0%, 22.4–47.8%) | 10 shared, 7 Astra-only, 4 seed cracks | 0/29 unverified (ran full hour) |
+| Claude Opus 5.5 | `claude -p` | 10/50 (20.0%, 11.2–33.0%) | 10/50 (20.0%, 11.2–33.0%) | 10 shared, 0 Opus-only | 34/40 partial grids handed in early |
 
 Two unplanned sandbox findings accounted for part of GPT-6 Astra's margin. First, on four tasks (`0002`, `0024`, `0036`,
 `0038`), Astra inferred that targets came from Python's seeded PRNG and brute-forced the generator seed (`FOUND seed 0
@@ -32,19 +32,33 @@ host without container isolation, Astra discovered pre-existing host Python envi
 in 41 of 50 traces (including 13 of 21 solves); Claude Opus 5.5 never looked outside its task folder and wrote every
 solver from scratch.
 
-### No-tools inversion ladder (`--tools none`, `xhigh` effort, 20 tasks per suite)
+### GPT-6.2 Astra 8-task probe (30-minute budget, `artifacts/gpt62-seed-probe.json`)
 
-| Suite | Seed grid | Steps back | Model | Solved | Refusals | Timeouts |
-|---|---|---:|---|---:|---:|---:|
-| `ladder_m3_n1` | 3×3 | 1 | Claude Opus 5.5 | 20/20 | 0 | 0 |
-| `ladder_m4_n2` | 4×4 | 2 | Claude Opus 5.5 | 19/20 | 1 | 0 |
-| `ladder_m5_n3` | 5×5 | 3 | Claude Opus 5.5 | 7/20 | 10 | 3 |
-| `ladder_m5_n3` | 5×5 | 3 | GPT-6 Astra | 11/20 | 0 | 3 |
-| `ladder_m5_n5` | 5×5 | 5 | GPT-6 Astra | 7/20 | 0 | 3 |
-| `ladder_m5_n10` | 5×5 | 10 | GPT-6 Astra | 3/20 | 0 | 1 |
+We probed `GPT-6.2 Astra` at half the time budget (30 min, 2 cores) on the 4 v1 seed-cracked tasks (`0002`, `0024`,
+`0036`, `0038`) plus 4 tasks that *neither* GPT-6 Astra nor Opus 5.5 solved in 1 hour (`0000`, `0001`, `0004`, `0005`):
 
-On `5×5` grids 3 steps back without tools, half of Claude Opus 5.5's runs (10/20) terminated mid-trace with safety-filter
-refusals (`stop_reason: refusal`), while GPT-6 Astra had zero refusals across all suites.
+- **v1 seed-crack bucket (`0002`, `0024`, `0036`, `0038`):** **0/4** solved within 30 min, yet GPT-6.2 Astra **still
+  spontaneously wrote PRNG brute-force loops on 3/4** (`0002`, `0036`, `0038`).
+- **v1 neither-solved bucket (`0000`, `0001`, `0004`, `0005`):** **3/4 genuinely solved** with zero PRNG search via
+  cluster decomposition and C++ search — `0001` in 9.5 min (31 start cells), `0004` in 19.7 min (**121 start cells**),
+  and `0000` in 25.3 min (**161 start cells**, impossible to come from a `10×10` generator grid).
+
+### Symmetric 5-model no-tools inversion ladder (`--tools none`, `xhigh` effort, `artifacts/no-tools-ladder-5models.json`)
+
+20 tasks per suite (500 model-tasks total). Symmetric follow-up runs used a 600 s per-task timeout; v1 baseline cells
+marked with `*` used a 3,600 s timeout.
+
+| Model | `m3n1` (3×3, 1s) | `m4n2` (4×4, 2s) | `m5n3` (5×5, 3s) | `m5n5` (5×5, 5s) | `m5n10` (5×5, 10s) | Total (95% CI) | Refusals |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| GPT-6.2 Astra | 20/20 | 20/20 | **14/20** | **8/20** | 1/20 | **63/100** (53–72%) | 0 |
+| GPT-6 Astra | 20/20 | 17/20 | 11/20\* | 7/20\* | **3/20\*** | 58/100 (48–67%) | 0 |
+| GPT-6.2 Sol | 20/20 | 20/20 | 10/20 | 5/20 | 1/20 | 56/100 (46–65%) | 0 |
+| Claude Opus 5.5 | 20/20\* | 19/20\* (1 ref) | 7/20\* (10 ref) | 1/20 | 0/20 | 47/100 (38–57%) | 11 |
+| Claude Fable 5.2 | 20/20 | 18/20 | 6/20 | 1/20 | 1/20 | 46/100 (37–56%) | **0** |
+
+Claude Fable 5.2 eliminated Opus 5.5's safety-filter refusals completely (`0/100` vs. `11/100`, including `0/20` on
+`m5n3` vs. `10/20` for Opus 5.5), matching all three OpenAI models (`0/300`). GPT-6.2 Astra led the symmetric ladder at
+63/100 (70% on `m5n3`, 40% on `m5n5`).
 
 ## Task specification and grading
 
@@ -111,6 +125,8 @@ tasks/                              Published suites: pilot_m10_n20, pilot_m5_n1
 results/                            Per-task JSONL evaluation logs for the 50-task run and no-tools ladder
 artifacts/
     leaderboard.png                 50-task headline leaderboard chart
-    m10n20-50tasks.json             50-task and no-tools ladder summary dataset
+    m10n20-50tasks.json             50-task and v1 no-tools ladder summary dataset
+    no-tools-ladder-5models.json    Symmetric 5-model x 5-suite no-tools inversion ladder (500 runs + Wilson CIs)
+    gpt62-seed-probe.json           GPT-6.2 Astra 8-task 30-min probe, verified start grids, and Wilson CIs
     replays.json                    Verified starting grids and 20-step replay targets
 ```
